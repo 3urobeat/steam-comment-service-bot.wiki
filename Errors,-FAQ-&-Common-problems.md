@@ -44,5 +44,5 @@ You can find all HTTP status codes here: [Wikipedia](https://en.wikipedia.org/wi
 
 ## FAQ/Common problems  
 
-**Q: I got a problem/bug that isn't listed here.**
+**Q: I got a problem/bug that isn't listed here.**  
 A: Please open a new [issue](https://github.com/HerrEurobeat/steam-comment-service-bot/issues/new/choose) and describe your problem there!
