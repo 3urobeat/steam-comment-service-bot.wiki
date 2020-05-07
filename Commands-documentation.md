@@ -11,7 +11,7 @@ This is the full documentation of all commands with their variations.
 | !unfriend     | `profileid`      | Unfriends the associated user from all logged in accounts if he is still on their friendlist. | 
 | !about        | No arguments     | Returns the link to this repository, my steam profile and a donation link.<br />The message also contains a disclaimer as well as a link to the owner's profile set in the config.json. |
 | !owner        | No arguments     | Returns a link to the owner's profile set in the config.json. |
-| !eval         | `javascript code` | Owner only. Disabled by default, needs to be toggled on with `enableevalcmd` in config.json.<h4>**Warning!** This will run any javascript code that was provided. It is strongly advised to leave this feature off unless you know exactly what this means! If you have multiple owners configured also they can run code on **your** machine!</h4> |
+| !eval         | `javascript code` | Owner only. Disabled by default, needs to be toggled on with `enableevalcmd` in config.json.<h4>**Warning!** This will run any javascript code that was provided. It is strongly advised to leave this feature off unless you know exactly what this means! If you have multiple owners configured they also can run code on **your** machine!</h4> |
 | !restart      | No arguments     | Owner only. Restarts the bot and checks for available updates. |
 | !group        | No arguments     | Only available when a group has been specified in the config.json.<br />The bot will try to send the user a group invite if the yourgroup64id has been specified in the config.json. If only yourgroup has been specified the bot will send the specified group link. |
   
