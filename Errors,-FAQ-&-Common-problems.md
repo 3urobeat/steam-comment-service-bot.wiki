@@ -14,12 +14,12 @@ Bot errors are errors that are being directly returned from my bot, not from ste
 ## Bot Errors:  
 | Error message | Description |
 | ---- | ---- |
-`The bot is currently waiting for the last requested comment to be finished in order to download an update!\nPlease wait a moment and try again.` | The bot found an available update and is waiting for the last comment process to be finished in order to install the update and restart. Please wait until the bot restarted before requesting a comment.
+`The bot is currently waiting for the last requested comment to be finished in order to download an update! Please wait a moment and try again.` | The bot found an available update and is waiting for the last comment process to be finished in order to install the update and restart. Please wait until the bot restarted before requesting a comment.
 `The bot owner set this command to owners only.` | The bot owner set `'allowcommentcmdusage'` in the config to false and you are not an owner (your steam64id is not in the config ownerid array).
 `You requested a comment in the last x minutes. Please wait the remaining x x.` | Your last comment request is more recent than the `'commentcooldown'` in the config.json file. Please wait for your cooldown to expire before requesting again. As the owner you can also do [!resetcooldown.](https://github.com/HerrEurobeat/steam-comment-service-bot/wiki/Commands-documentation)  
 `You are currently recieving previously requested comments. Please wait for them to be completed.` | You recently requested comments which are still not all sent yet. This error can't be bypassed by any setting or user. 
 `Someone else requested a comment in the last xms. Please wait a moment.` | The last comment request of another user is more recent than the `'globalcommentcooldown'` in the config.json file.  
-`You can request max. ${Object.keys(controller.communityobject).length} comments` | You requested a largger amount of comments that are possible. This number depends on how many accounts are logged in.  
+`You can request max. x comments` | You requested a larger amount of comments that are possible. This number depends on how many accounts are logged in.  
 `This is not a valid profileid` | You have provided an steam64id that doesn't seem to exist.  
 `Specifying a profileid is only allowed for the botowner when allowcommentcmdusage is set to false.` | You can only comment on another profile when `'allowcommentcmdusage'`is set to false in the config and you are an owner.  
 
