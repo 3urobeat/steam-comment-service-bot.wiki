@@ -21,7 +21,7 @@ Bot errors are errors that are being directly returned from my bot, not from ste
 `Someone else requested a comment in the last xms. Please wait a moment.` | The last comment request of another user is more recent than the `'globalcommentcooldown'` in the config.json file.  
 `You can request max. x comments` | You requested a larger amount of comments that are possible. This number depends on how many accounts are logged in.  
 `This is not a valid profileid` | You have provided an steam64id that doesn't seem to exist.  
-`Specifying a profileid is only allowed for the botowner when allowcommentcmdusage is set to false.` | You can only comment on another profile when `'allowcommentcmdusage'`is set to false in the config and you are an owner.  
+`Specifying a profileid is only allowed for bot owners.` | You can only comment on another profile when your steam64id is in the ownerid array. | 
 
   
 ## Steam Errors:
