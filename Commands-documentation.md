@@ -9,7 +9,7 @@ This is the full documentation of all commands with their variations.
 | !info         | No arguments     | Get useful information about the bot and you. | 
 | !resetcooldown | `profileid`     | Owner only. Resets your comment cooldown or of the provided profileid. |
 | !unfriend     | `profileid`      | Unfriends the associated user from all logged in accounts if he is still on their friendlist. | 
-| !leavegroup   | `groupid64 or group url | Leave this group with all bot accounts. | 
+| !leavegroup   | `groupid64 or group url` | Leave this group with all bot accounts. | 
 | !failed       | No arguments     | See the exact errors of your last comment request. | 
 | !about        | No arguments     | Returns the link to this repository, my steam profile and a donation link.<br />The message also contains a disclaimer as well as a link to the owner's profile set in the config.json. |
 | !owner        | No arguments     | Returns a link to the owner's profile set in the config.json. |
