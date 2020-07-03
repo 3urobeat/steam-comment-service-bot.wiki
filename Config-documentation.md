@@ -4,7 +4,7 @@ This is the full documentation to customize your `config.json`.
 | Key           | Usage            | Description  |
 | ------------- | ---------------- | ----- |
 | disableautoupdate | true or false | Disables auto updates. **Setting to true is not recommended!** Default: false | 
-| status        | [Status Codes](https://github.com/DoctorMcKay/node-steam-user/blob/master/enums/EPersonaState.js) | Sets your status. (Online, Busy etc.) |
+| childaccsplaygames | true or false | Defines if your child accounts play games set in config. (This doesn't include the first argument (custom game)) |
 | commentdelay  | Number in ms | Adds a delay between each comment to prevent a cooldown from steam. Default: 5000
 | logindelay    | Number in ms | Adds a delay between each login when the bot is started to prevent a cooldown from steam. Default: 2500 
 | allowcommentcmdusage | true or false | Allows other users to use the !comment command or restrict it to the owner. **ownerid needs to be set in config!**
