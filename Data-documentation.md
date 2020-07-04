@@ -1,5 +1,5 @@
 # Data.json  
-This is the full documentation of the `data.json`. This file is **not** intended to be edited!  
+This is the full documentation of the `data.json` file. This file is **not** intended to be edited!  
 This file is used to store data the user shouldn't edit to make start.js dynamic so that I can even change the file that start.js starts without actually updating start.js. This is important for the automatic updater to function.  
 
 | Key           | Description  |
