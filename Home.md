@@ -14,5 +14,3 @@ PayPal: https://paypal.me/3urobeat
 See the development: https://github.com/HerrEurobeat/steam-comment-service-bot/projects  
 Created with: Visual Studio Code  
 Hosted on: Raspberry Pi 3 Model B  
-
-Steam Comment Service Bot - Created with ❤ and a lot of time.  
