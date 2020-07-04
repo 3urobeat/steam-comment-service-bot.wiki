@@ -1,0 +1,1 @@
+Steam Comment Service Bot - Created with ❤ and a lot of time.
