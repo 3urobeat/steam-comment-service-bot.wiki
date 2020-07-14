@@ -1,6 +1,7 @@
 # Config  
 This is the full documentation to customize your `config.json`.
-
+**Note:** You don't need to change any values except the owner and ownerid values. Everything else is configured to work out of the box but there might be better settings for your specific situation. Recommendation: Try the default values and customize them if you get errors/problems.  
+  
 | Key           | Usage            | Description  |
 | ------------- | ---------------- | ----- |
 | disableautoupdate | true or false | Disables auto updates. **Setting to true is not recommended!** Default: false | 
