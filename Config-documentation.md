@@ -7,7 +7,6 @@ This is the full documentation to customize your `config.json`.
 | disableautoupdate | true or false | Disables auto updates. **Setting to true is not recommended!** Default: false | 
 | childaccsplaygames | true or false | Defines if your child accounts play games set in config. (This doesn't include the first argument (custom game)) |
 | commentdelay  | Number in ms | Adds a delay between each comment to prevent a cooldown from steam. Default: 5000
-| logindelay    | Number in ms | Adds a delay between each login when the bot is started to prevent a cooldown from steam. Default: 2500 
 | allowcommentcmdusage | true or false | Allows other users to use the !comment command or restrict it to the owner. **ownerid needs to be set in config!**
 | skipSteamGuard | true or false | When true, the bot will skip all accounts that require a steamGuard to be typed in when logging in. Default: false |
 | commentcooldown | Number in min | Applies this cooldown in minutes to every user who used the !comment command to prevent spam. Set to 0 to disable cooldown. Default: 5
@@ -21,3 +20,4 @@ This is the full documentation to customize your `config.json`.
 | owner         | "url to profile" | Advertise your own profile with the !owner command. Leave it empty (like this: "") to disable the command. |
 | ownerid       | ["profile id1", "id2"] | Needs to be set to enable different bot owner only features. You can set multiple ids like in the example to have multiple owners. |
 | enableevalcmd | true or false | The eval command allows the botowner to run javascript code from the steam chat. **Warning: This can harm your machine! Leave it to false if you don't know what you are doing!** Default: false |
+| enableurltocomment | true or false | Enables or disables the webserver to request comments via URL and to view the log from your browser. |
