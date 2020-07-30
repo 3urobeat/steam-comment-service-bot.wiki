@@ -20,4 +20,4 @@ This is the full documentation to customize your `config.json`.
 | owner         | "url to profile" | Advertise your own profile with the !owner command. Leave it empty (like this: "") to disable the command. |
 | ownerid       | ["profile id1", "id2"] | Needs to be set to enable different bot owner only features. You can set multiple ids like in the example to have multiple owners. |
 | enableevalcmd | true or false | The eval command allows the botowner to run javascript code from the steam chat. **Warning: This can harm your machine! Leave it to false if you don't know what you are doing!** Default: false |
-| enableurltocomment | true or false | Enables or disables the webserver to request comments via URL and to view the log from your browser. |
+| enableurltocomment | true or false | Enables or disables the webserver to request comments via URL and to view the log from your browser. Default: true |
