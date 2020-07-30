@@ -7,7 +7,7 @@ This is the full documentation of all commands with their variations.
 | !comment      | User: `number_of_comments`<br /><br />Owner: `number_of_comments profileid` | Request as many comments as you wish. If number is greater than accounts used, an error will return.<br />Owner specific: Provide a profileid to send comments to a specific steam profile. You must always provide `num_of_comms` when providing `profileid`.<br /><br />If only 1 bot account is started you don't need to provide `num_of_comms`. When no `profileid` has been provided the bot will always use the profile of the requesting user.<br />The bot will return how many comments have failed. |
 | !ping         | No arguments     | Returns a `'Pong!'` and heartbeat. Can be used to check if the bot is responsive | 
 | !info         | No arguments     | Get useful information about the bot and you. | 
-| !resetcooldown | `profileid`     | Resets your comment cooldown or of the provided profileid. (Owner only.) |
+| !resetcooldown | `profileid` or `global` | Clear your, the profileid's or the global comment cooldown. Alias: !rc (Owner only.) |
 | !addfriend    | `profileid`      | Adds the profileid with all bot accounts. **This only works with unlimited accounts!** (Owner only.) |
 | !unfriend     | `profileid`      | Unfriends the associated user from all logged in accounts if he is still on their friendlist. (Owner only.) | 
 | !leavegroup   | `groupid64` or `group url` | Leave this group with all bot accounts. (Owner only.) | 
@@ -17,6 +17,7 @@ This is the full documentation of all commands with their variations.
 | !eval         | `javascript code` | Disabled by default, needs to be toggled on with `enableevalcmd` in config.json.<h4>**Warning!** This will run any javascript code that was provided. It is strongly advised to leave this feature off unless you know exactly what this means! If you have multiple owners configured they also can run code on **your** machine!</h4> (Owner only.) |
 | !restart      | No arguments     | Restarts the bot and checks for available updates. (Owner only.) |
 | !group        | No arguments     | Only available when a group has been specified in the config.json.<br />The bot will try to send the user a group invite if the yourgroup64id has been specified in the config.json. If only yourgroup has been specified the bot will send the specified group link. |
+| !update       | `true` | Check for an available update. 'true' forces an update. |
   
 <br /><br />
 To get more information about responses in form of an error that one of these commands could return, visit the `Errors & FAQ` page in this wiki.  
