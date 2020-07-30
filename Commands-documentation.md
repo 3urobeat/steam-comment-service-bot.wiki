@@ -5,7 +5,7 @@ This is the full documentation of all commands with their variations.
 | ------------- | ---------------- | ------------ |
 | !help         | No arguments     | Returns a list of commands available to the user.<br />Normal users will not see features that are only available for owners. |
 | !comment      | User: `number_of_comments`<br /><br />Owner: `number_of_comments profileid` | Request as many comments as you wish. If number is greater than accounts used, an error will return.<br />Owner specific: Provide a profileid to send comments to a specific steam profile. You must always provide `num_of_comms` when providing `profileid`.<br /><br />If only 1 bot account is started you don't need to provide `num_of_comms`. When no `profileid` has been provided the bot will always use the profile of the requesting user.<br />The bot will return how many comments have failed. |
-| !ping         | No arguments     | Returns a `'Pong!'` and heartbeat. Can be used to check if the bot is responsive | 
+| !ping         | No arguments     | Returns a `'Pong!'` and ping to Steam's servers. Can be used to check if the bot is responsive | 
 | !info         | No arguments     | Get useful information about the bot and you. | 
 | !resetcooldown | `profileid` or `global` | Clear your, the profileid's or the global comment cooldown. Alias: !rc (Owner only.) |
 | !addfriend    | `profileid`      | Adds the profileid with all bot accounts. **This only works with unlimited accounts!** (Owner only.) |
