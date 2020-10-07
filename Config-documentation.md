@@ -13,7 +13,7 @@ This is the full documentation to customize your `config.json`.
 | globalcommentcooldown | Number in ms | Applies this cooldown in milliseconds to every comment command usage to prevent getting a cooldown from steam. The user specific commentcooldown will still be applied. Set to 0 to disable. Default: 90000 |
 | repeatedComments | Number | Defines how often one account is allowed to comment. (Comment Process will loop until repeatedComments) Default: 2 |
 | unfriendtime  | Days | Number of days the bot will wait before unfriending someone who hasn't requested a comment in that time period except the owner. Set to 0 to disable. |
-| playinggames  | ["custom game", game id] | This custom text will be shown on your profile as the name of a game you are playing. The bot will play the set game id. |
+| playinggames  | ["custom game", game id, game id] | This custom text will be shown on your profile as the name of a game you are playing. The bot will play the set game ids. |
 | yourgroup     | "url to group" | Advertise your group with the !group command. Leave it empty (like this: "") to disable the command. |
 | botsgroupid   | "url to group" | All bot accounts will join this group. Disable this feature by leaving the brackets empty (like this: ""). |
 | acceptgroupinvites | true or false | Defines if the bots will accept group invites from other users. A group invite from the main bot will always be accepted. |
