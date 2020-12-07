@@ -44,4 +44,7 @@ You can find all HTTP status codes here: [Wikipedia](https://en.wikipedia.org/wi
 ## FAQ/Common problems  
 
 **Q: I got a problem/bug that isn't listed here.**  
-A: Please open a new [issue](https://github.com/HerrEurobeat/steam-comment-service-bot/issues/new/choose) and describe your problem there!
+A: Please open a new [issue](https://github.com/HerrEurobeat/steam-comment-service-bot/issues/new/choose) and describe your problem there!  
+
+**Q: Can my bot accounts get banned by using this?**  
+A: As long as you **don't spam** comments or post comments with malicious content you won't get banned. Inappropiate behaviour can result in a Community Ban.  
