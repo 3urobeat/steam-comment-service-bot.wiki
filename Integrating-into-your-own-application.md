@@ -11,4 +11,9 @@ If your bot is running on a different machine you will need to provide the IP of
 
 Requesting comments is very easy now. Just ping the `/comment` page with the required query parameters shown on the page you just opened and the webserver will respond with a HTTP status code and a message.  
 Webserver comment requests will bypass the user specific cooldown but not the global cooldown.  
-Webserver comment requests will always be credited to the first owner set in the config.
+Webserver comment requests will always be credited to the first owner set in the config.  
+
+Example:  
+`http://localhost:3034/comment?n=5&id=76561198260031749&key=pc90qtmzfk`  
+
+This will request 5 comments for the steam profile `76561198260031749`.  
