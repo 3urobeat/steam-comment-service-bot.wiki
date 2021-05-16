@@ -1,5 +1,7 @@
 # Version Changelog  
-
+  
+This page lists all `master` branch versions including the release date, changes and a link to the commit.  
+  
 | Release Date | Version | Changes  | Commit |
 | ------------ | ------- | -------- | ------ |
 | Aug 6, 2019 | 1.0 & 1.1 | Created basic bot that can comment comment once on it's own. | [8f8dd27](https://github.com/HerrEurobeat/steam-bots/commit/8f8dd27) & [2ccebc8](https://github.com/HerrEurobeat/steam-bots/commit/2ccebc8) |
