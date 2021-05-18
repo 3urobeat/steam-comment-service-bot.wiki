@@ -35,11 +35,11 @@ You can find all HTTP status codes here: [Wikipedia](https://en.wikipedia.org/wi
 `Error: Unknown error` | As the error already states - the reason is unknown. Just try again.  
 `Error: There was a problem posting your comment. Please try again` | Reason unknown - wait a moment and try again.  
 `Error: You've been posting too frequently, and can't make another post right now` | The account has made too many comments in a specific time frame. Wait a few minutes and try again.  
-`Error: The settings on this account do not allow you to add comments` | The profile's comment section you are trying to comment on is private, your bot account doesn't meet steams regulations or you have a cooldown. Try again later. Read more about steam limitations: [Click](https://github.com/HerrEurobeat/steam-comment-service-bot#steam-limitations)  
+`Error: The settings on this account do not allow you to add comments` | The profile's comment section you are trying to comment on is private, your bot account doesn't meet steams regulations or you have a cooldown. I don't know for sure but I have the feeling that a comment section also has a limit of comments it can recieve in a given timeframe. Try again later. Read more about steam limitations: [Click](https://github.com/HerrEurobeat/steam-comment-service-bot#steam-limitations)  
 `Error: socket hang up` | The steam servers seem to have a problem/are down. Check [steam server status.](https://steamstat.us)  
 `Error: Failed loading profile data, please try again later` | The bot couldn't get profile data to prevent other possible errors and give a more precise error. Do not worry, the comment process can still work fine but other preventable errors could occur.
-`Error: Already logged on, cannot log on again` | The account is already logged in somewhere. Make sure the bot is not running already and that you aren't logged into them in your browser. Also make sure the bot is not in a .zip anymore.
-`Error: To post this comment, your account must have Steam Guard enabled` | You must have at least an email steam guard configured for that account in order to comment on any steam profile.  
+`Error: Already logged on, cannot log on again` | The account is already logged in somewhere. Make sure the bot is not running already and that you aren't logged into them in your browser. Also make sure the bot is not in a compressed folder (.zip) anymore.
+`Error: To post this comment, your account must have Steam Guard enabled` | You must have at least an email steam guard configured for that account in order to comment on any steam profile. Read more about steam limitations: [Click](https://github.com/HerrEurobeat/steam-comment-service-bot#steam-limitations)  
 
 ## FAQ/Common problems  
 
