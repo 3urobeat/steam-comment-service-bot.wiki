@@ -34,7 +34,7 @@ You can find all HTTP status codes here: [Wikipedia](https://en.wikipedia.org/wi
 | ----- | ----- |
 `Error: Unknown error` | As the error already states - the reason is unknown. Just try again.  
 `Error: There was a problem posting your comment. Please try again` | Reason unknown - wait a moment and try again.  
-`Error: You've been posting too frequently, and can't make another post right now` | The account has made too many comments in a specific time frame. Wait a few minutes and try again.  
+`Error: You've been posting too frequently, and can't make another post right now` | The account has made too many comments in a short time frame. Wait a few minutes and try again. I think Steam also limits the amount of comments a profile can recieve in a short time frame.  
 `Error: The settings on this account do not allow you to add comments` | The profile's comment section you are trying to comment on is private, your bot account doesn't meet steams regulations or you have a cooldown. I don't know for sure but I have the feeling that a comment section also has a limit of comments it can recieve in a given timeframe. Try again later. Read more about steam limitations: [Click](https://github.com/HerrEurobeat/steam-comment-service-bot#steam-limitations)  
 `Error: socket hang up` | The steam servers seem to have a problem/are down. Check [steam server status.](https://steamstat.us)  
 `Error: Failed loading profile data, please try again later` | The bot couldn't get profile data to prevent other possible errors and give a more precise error. Do not worry, the comment process can still work fine but other preventable errors could occur.
