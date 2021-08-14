@@ -14,4 +14,4 @@ The bot will automatically spread all your bot accounts over all available proxi
 Your proxies should be in this format: `http://user:pass@1.2.3.4:8081`  
 
 Please note that Steam might block some proxy providers.  
-I personally have no experience where to buy working proxies so you have to do your own research.  
+I personally have no experience where to buy working proxies so I sadly can't make any recommendations.  
