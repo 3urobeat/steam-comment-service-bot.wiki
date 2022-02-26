@@ -26,7 +26,7 @@ This is the full documentation of all commands with their variations.
 | !eval         | `javascript code` | Disabled by default, needs to be toggled on with `enableevalcmd` in config.json.<h4>**Warning!** This will run any javascript code that was provided. It is strongly advised to leave this feature off unless you know exactly what this means! If you have multiple owners configured they also can run code on **your** machine!</h4> (Owner only.) |
 | !restart      | No arguments     | Restarts the bot and checks for available updates. (Owner only.) |
 | !stop         | No arguments     | Stops the bot. (Owner only.) |
-| !log          | No arguments     | Shows the last 25 lines of the log. (Owner only.) |
+| !log          | No arguments     | Shows the last 15 lines of the log. (Owner only.) |
 | !group        | No arguments     | Only available when a group has been specified in the config.json.<br />The bot will try to send the user a group invite if the yourgroup64id has been specified in the config.json. If only yourgroup has been specified the bot will send the specified group link. |
 | !update       | `true` | Check for an available update. 'true' forces an update. |
   
