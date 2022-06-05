@@ -12,5 +12,5 @@ YouTube Tutorial: https://youtu.be/gmA-ccD05g4
 Discord Account: 3urobeat#0975  
 PayPal: https://paypal.me/3urobeat  
 See the development: https://github.com/HerrEurobeat/steam-comment-service-bot/projects  
-Created with: Visual Studio Code  
-Hosted on: Raspberry Pi 3 Model B  
+Created with: Visual Studio Code (VSCodium)  
+Hosted on: my homeserver (i5 3470S, 16GB DDR3, 1TB HDD)  
