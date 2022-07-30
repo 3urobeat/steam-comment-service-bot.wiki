@@ -17,4 +17,4 @@ This file is used to store data the user shouldn't edit to make start.js dynamic
 | whatsnew      | Shows new features of the last update. |
 | urlrequestsecretkey | This is the key to authorize a comment request via the webserver. |
 | timesloggedin | A number that counts how often the bot has been started. Used to calculate the estimated login time. |
-| totallogintime | A number where the average login time of one account gets added to. Used to calculate the estimated login time. |
+| totallogintime | Number of seconds where the average login time of one account gets added to. Used to calculate the estimated login time. |
