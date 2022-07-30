@@ -16,7 +16,7 @@ This is the full documentation to customize your `advancedconfig.json`.
 | acceptFriendRequests | true or false | If the bot should accept friend requests. Default: true |
 | setPrimaryGroup | true or false | If the bot should set `yourgroup` in `config.json` as the primary group of each bot. **Does currently not work because of node-steamcommunity!** Default: false |
 | commandCooldown | Number in ms | Timeframe in which a user is allowed to use 5 commands before it is considered as spamming and the user gets blocked for 90 seconds. Default: 12000 |
-| disableCommentCmd | true or false | Disables the comment command and responds with a bot in maintenance mode message. Default: false |
+| disableCommentCmd | true or false | Disables the comment and resetcooldown commands and responds with a maintenance message Default: false |
 | retryFailedComments | true or false | If the bot should retry comments that failed in a comment request. Default: false |
 | retryFailedCommentsDelay | Number in ms | Time the bot will wait before retrying the failed comments. Default: 300000 |
 | retryFailedCommentsAttempts | Number | How often the bot should retry a failed comment. Default: 1 |
