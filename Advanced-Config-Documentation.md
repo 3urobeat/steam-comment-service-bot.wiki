@@ -6,8 +6,8 @@ This is the full documentation to customize your `advancedconfig.json`.
   
 | Key           | Usage            | Description  |
 | ------------- | ---------------- | ------------ |
-| _disclaimer_ | String | No functionality. Just a comment pointing to the normal config. |
-| _help_ | String | No functionality. Links directly to here to provide easily accessible explanations. |
+| \_disclaimer\_ | String | No functionality. Just a comment pointing to the normal config. |
+| \_help\_ | String | No functionality. Links directly to here to provide easily accessible explanations. |
 | disableautoupdate | true or false | Disables auto updates. **Setting to true is not recommended!** Default: false | 
 | loginDelay  | Number in ms | Time the bot will wait between logging in each account to prevent an IP ban. Default: 2500 |
 | relogTimeout | Number in ms | Time the bot will wait after loosing connection to Steam before trying to check if Steam/your internet is up again. Default: 30000 |
