@@ -8,7 +8,7 @@ Please select a page from the page menu that is located on the right side.
 Steam profile: https://steamcommunity.com/id/3urobeat  
 Steam group: https://steamcommunity.com/groups/3urobeatGroup  
 Comment Bot: https://steamcommunity.com/id/3urobeatscommentbot  
-YouTube Tutorial: https://youtu.be/gmA-ccD05g4  
+YouTube Tutorial: https://youtu.be/8J78rC9Z28U  
 Discord Account: 3urobeat#0975  
 PayPal: https://paypal.me/3urobeat  
 See the development: https://github.com/HerrEurobeat/steam-comment-service-bot/projects  
