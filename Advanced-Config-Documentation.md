@@ -15,6 +15,7 @@ This is the full documentation to customize your `advancedconfig.json`.
 | maxLogOnRetries | Number | Amount of times the bot will retry logging in to an account if the first try fails. Default: 1 |
 | useLocalIP | true or false | If the bot should use your real IP as well when using proxies. Default: true |
 | acceptFriendRequests | true or false | If the bot should accept friend requests. Default: true |
+| forceFriendlistSpaceTime | Number in days | Amount of days a user hasn't requested comments to get unfriended if only one friend slot is left. Set to 0 to disable. Default: 4 |
 | setPrimaryGroup | true or false | If the bot should set `yourgroup` in `config.json` as the primary group of each bot. **Does currently not work because of node-steamcommunity!** Default: false |
 | commandCooldown | Number in ms | Timeframe in which a user is allowed to use 5 commands before it is considered as spamming and the user gets blocked for 90 seconds. Default: 12000 |
 | disableCommentCmd | true or false | Disables the comment and resetcooldown commands and responds with a maintenance message Default: false |
