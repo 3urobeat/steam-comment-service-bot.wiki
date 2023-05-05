@@ -41,6 +41,11 @@ You can find all HTTP status codes here: [Wikipedia](https://en.wikipedia.org/wi
 `Error: Already logged on, cannot log on again` | The account is already logged in somewhere. Make sure the bot is not running already and that you aren't logged into them in your browser. Also make sure the bot is not in a compressed folder (.zip) anymore.
 `Error: To post this comment, your account must have Steam Guard enabled` | You must have at least an email steam guard configured for that account in order to comment on any steam profile. Read more about steam limitations: [Click](https://github.com/HerrEurobeat/steam-comment-service-bot#steam-limitations)  
 
+<br /><br />
+| Login Errors | Description |
+| ----- | ----- |
+`Error: AccessDenied` | This can happen if your session got invalidated for some reason. This can often be solved by deleting the `tokens.db` file, located at `src/data/` inside the bot folder, or by only removing the one line of the affected account inside the `tokens.db` file.  
+
 ## FAQ/Common problems  
 
 **Q: I got a problem/bug that isn't listed here.**  
