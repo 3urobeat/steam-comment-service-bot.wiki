@@ -15,10 +15,10 @@ This is the full documentation to customize your `config.json`.
 | maxOwnerComments | Number | Defines how many comments owners can request (every user in the ownerid array). Will automatically use accounts multiple times if it is greater than the amount of accounts logged in. |
 | randomizeAccounts | true or false | Defines if the order of accounts used to comment should be random. Default: false |
 | unfriendtime | Days | Number of days the bot will wait before unfriending someone who hasn't requested a comment in that time period except the owner. Set to 0 to disable. |
-| playinggames | ["custom game", game id, game id, ...] | This custom text will be shown on your profile as the name of a game you are playing. The bot will play the set game ids. |
-| childaccplayinggames | ["custom game", game id, game id] | Same behaviour ad functionality as playinggames but sets the status and games for all child accounts. |
+| playinggames | ["custom game", game id, game id, ...] | This custom text will be shown on your profile as the name of a game you are playing. The bot will play the set game ids. Don't provide a string to disable the custom game text. |
+| childaccplayinggames | ["custom game", game id, game id] | Same behaviour as playinggames but sets the status and games for all child accounts. |
 | yourgroup | "url to group" | Advertise your group with the !group command. Leave it empty (like this: "") to disable the command. |
 | botsgroupid | "url to group" | All bot accounts will join this group. Disable this feature by leaving the brackets empty (like this: ""). |
 | acceptgroupinvites | true or false | Defines if the bots will accept group invites from other users. A group invite from the main bot will always be accepted. |
 | owner | "url to profile" | Advertise your own profile with the !owner command. Leave it empty (like this: "") to disable the command. |
-| ownerid | ["profile link or id1", "id2"] | Sets these users as owners. Needs to be set to enable you to use bot owner only features. You can set profile links or ids like in the example to have multiple owners. |
+| ownerid | ["profile link or id1", "id2"] | Sets these users as owners. Needs to be set to use the bot. You can set profile links or ids like in the example to have multiple owners. |
