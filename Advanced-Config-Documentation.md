@@ -18,7 +18,7 @@ This is the full documentation to customize your `advancedconfig.json`.
 | forceFriendlistSpaceTime | Number in days | Amount of days a user hasn't requested comments to get unfriended if only one friend slot is left. Set to 0 to disable. Default: 4 |
 | setPrimaryGroup | true or false | If the bot should set `yourgroup` in `config.json` as the primary group of each bot. **Does currently not work because of node-steamcommunity!** Default: false |
 | commandCooldown | Number in ms | Timeframe in which a user is allowed to use 5 commands before it is considered as spamming and the user gets blocked for 90 seconds. Default: 12000 |
-| disableCommentCmd | true or false | Disables the comment and resetcooldown commands and responds with a maintenance message Default: false |
+| restrictAdditionalCommandsToOwners | Array with cmd names as strings | Restricts more commands and their aliases to owners only. Default: [] |
 | retryFailedComments | true or false | If the bot should retry comments that failed in a comment request. Default: false |
 | retryFailedCommentsDelay | Number in ms | Time the bot will wait before retrying the failed comments. Default: 300000 |
 | retryFailedCommentsAttempts | Number | How often the bot should retry a failed comment. Default: 1 |
@@ -28,5 +28,6 @@ This is the full documentation to customize your `advancedconfig.json`.
 | printDebug | true or false | Enables and logs debug messages of the bot. Default: false |
 | steamUserDebug | true or false | Enables and logs debug messages of the steam-user lib. Default: false |
 | steamUserDebugVerbose | true or false | Enables and logs debug-verbose messages of the steam-user lib. Default: false |
+| steamSessionDebug | true or false | Enabled and logs debug messages of the steam-session lib. Default: false |
 | logAnimationSpeed | Number in ms | Time the logging lib will wait between each frame of an animation. Default: 250 |
 
