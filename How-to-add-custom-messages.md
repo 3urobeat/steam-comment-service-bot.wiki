@@ -17,4 +17,6 @@ Example of how your `customlang.json` could look like after changing the `userad
 }
 ```  
 
-Note: Some messages may have words in them that will be replaced by the bot when sending the message. You should be able to spot them easily like for example `steam64id` in the `failedcmdmsg` message. You should include them in your custom message aswell.
+Notes:  
+- Some messages may have words in them that will be replaced by the bot when sending the message. You should be able to spot them easily like for example `steamID64` in the `failedcmdmsg` message. You should include them in your custom message as well.
+- Don't hardcode command prefixes and instead use the keyword `cmdprefix`. It will be replaced by messages that support it by default.
