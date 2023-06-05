@@ -1,6 +1,6 @@
 # Data.json  
-This is the full documentation of the `data.json` file. This file is **not** intended to be edited!  
-This file is used to store data the user shouldn't edit to make start.js dynamic so that I can even change the file that start.js starts without actually updating start.js. This is important for the automatic updater to function.  
+This is the full documentation of the `data.json` file. This file must **not** be edited!  
+It stores various persistent data about what version the bot is running, which file to start, etc.  
 
 | Key           | Description  |
 | ------------- | ------------ |
@@ -15,6 +15,5 @@ This file is used to store data the user shouldn't edit to make start.js dynamic
 | firststart    | Defines if the whatsnew and please give my repo a star message is being shown. |
 | compatibilityfeaturedone | Defines if the compatibility feature ran already. |
 | whatsnew      | Shows new features of the last update. |
-| urlrequestsecretkey | This is the key to authorize a comment request via the webserver. |
 | timesloggedin | A number that counts how often the bot has been started. Used to calculate the estimated login time. |
 | totallogintime | Number of seconds where the average login time of one account gets added to. Used to calculate the estimated login time. |
