@@ -1,6 +1,6 @@
 If you would like to integrate the comment command into your own application or you just don't want to deal with the Steam Chat then that is no problem! This can easily be done by pinging an URL.  
 
-First make sure that `enableurltocomment` is set to `true` in your `advancedconfig.json`. If that is the case and you start the bot then you should see a message like this:
+First make sure that you started the bot at least once.`enableurltocomment` is set to `true` in your `advancedconfig.json`. If that is the case and you start the bot then you should see a message like this:
 ```
 EnableURLToComment is on: Server is listening on port 3034.
 Visit it on: localhost:3034
