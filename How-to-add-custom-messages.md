@@ -1,2 +1,2 @@
 This page has moved to the `wiki` folder!  
-Click here to get redirected: https://github.com/HerrEurobeat/steam-comment-service-bot/blob/beta-testing/docs/wiki/customlang_doc.md
+Click here to get redirected: https://github.com/HerrEurobeat/steam-comment-service-bot/blob/master/docs/wiki/customlang_doc.md
